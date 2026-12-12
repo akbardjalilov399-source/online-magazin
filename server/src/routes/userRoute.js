@@ -1,8 +1,8 @@
 
 import { Router } from "express";
 
-import { Signup } from "../auth/signup.js";
-import { Login } from "../auth/login.js";
+import { Signup } from "../auth/Signup.js";
+import { Login } from "../auth/Login.js";
 
 import { getUsersCount } from "../controllers/userController.js";
 
